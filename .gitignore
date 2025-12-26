@@ -1,0 +1,125 @@
+# Keil MDK-ARM编译输出
+MDK-ARM/DebugConfig/
+MDK-ARM/Listings/
+MDK-ARM/Objects/
+MDK-ARM/RTE/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/*.bak
+MDK-ARM/*.ddk
+MDK-ARM/*.edk
+MDK-ARM/*.lst
+MDK-ARM/*.lnp
+MDK-ARM/*.mpf
+MDK-ARM/*.mpj
+MDK-ARM/*.omf
+MDK-ARM/*.plg
+MDK-ARM/*.rpt
+MDK-ARM/*.tmp
+MDK-ARM/*.__i
+MDK-ARM/*.crf
+MDK-ARM/*.o
+MDK-ARM/*.d
+MDK-ARM/*.axf
+MDK-ARM/*.tra
+MDK-ARM/*.dep
+MDK-ARM/JLinkLog.txt
+MDK-ARM/JLinkSettings.ini
+
+# 编译输出目录
+DebugConfig/
+Listings/
+Objects/
+RTE/
+
+# Keil备份和临时文件
+*.bak
+*.ddk
+*.edk
+*.lst
+*.lnp
+*.mpf
+*.mpj
+*.omf
+*.plg
+*.rpt
+*.tmp
+*.__i
+*.crf
+*.o
+*.d
+*.axf
+*.tra
+*.dep
+
+# Keil用户设置（保留.uvprojx但忽略用户配置）
+*.uvguix.*
+*.uvoptx
+
+# J-Link调试器配置
+JLinkLog.txt
+JLinkSettings.ini
+JLinkDevices.xml
+
+# 标准C/C++编译产物
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lss
+*.sym
+*.lst
+*.su
+*.idb
+*.pdb
+
+# 标准忽略文件
+*.exe
+*.out
+*.lib
+*.a
+*.so
+*.dll
+*.dylib
+
+# 编辑器和IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# Windows系统文件
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python（如果有辅助脚本）
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# 用户数据文件（可选，根据需要调整）
+# SD卡数据文件示例（如果不想上传测试数据）
+# *.csv
+# *.bin
+# *.dat
+
+# 临时测试文件
+test/
+temp/
+tmp/
+
